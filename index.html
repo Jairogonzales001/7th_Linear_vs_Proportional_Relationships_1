@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linear vs. Proportional Relationships - Part 1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Linear vs. Proportional Relationships - Part 1</h1>
+            <p class="subtitle">Standards: MA.8.AR.3.1, MA.K12.MTR.2.1</p>
+        </header>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="progress-text" id="progressText">0%</span>
+        </div>
+
+        <!-- Phase Navigation -->
+        <div class="phase-nav">
+            <div class="phase-dot active" data-phase="1">1</div>
+            <div class="phase-dot" data-phase="2">2</div>
+            <div class="phase-dot" data-phase="3">3</div>
+            <div class="phase-dot" data-phase="4">4</div>
+            <div class="phase-dot" data-phase="5">5</div>
+        </div>
+
+        <!-- Phase 1: Introduction -->
+        <div class="content-card active" id="phase1">
+            <div class="phase-header">
+                <span class="phase-number">Phase 1</span>
+                <h2>Introduction</h2>
+            </div>
+
+            <div class="objectives-box">
+                <h3>Learning Objectives</h3>
+                <ul>
+                    <li>Understand the characteristics of proportional relationships</li>
+                    <li>Recognize that proportional relationships pass through the origin</li>
+                    <li>Identify proportional relationships from tables and graphs</li>
+                    <li>Distinguish between linear and proportional relationships</li>
+                </ul>
+            </div>
+
+            <div class="intro-content">
+                <h3>Understanding Relationships Between Variables</h3>
+                <p>In mathematics, we often study how two quantities relate to each other. Two important types of relationships are <strong>proportional relationships</strong> and <strong>linear relationships</strong>. While they may seem similar, there's a key difference that sets them apart!</p>
+
+                <div class="key-concepts">
+                    <h3>Key Formulas</h3>
+                    <div class="concept-grid">
+                        <div class="concept-item">
+                            <h4>Proportional</h4>
+                            <p>y = kx</p>
+                            <small>k = constant of proportionality</small>
+                        </div>
+                        <div class="concept-item">
+                            <h4>Linear</h4>
+                            <p>y = mx + b</p>
+                            <small>m = slope, b = y-intercept</small>
+                        </div>
+                        <div class="concept-item">
+                            <h4>Constant Ratio</h4>
+                            <p>k = y/x</p>
+                            <small>Same for all points (proportional)</small>
+                        </div>
+                        <div class="concept-item">
+                            <h4>Origin Test</h4>
+                            <p>(0, 0)</p>
+                            <small>Proportional passes through origin</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison-section">
+                    <h3>Proportional vs. Linear: What's the Difference?</h3>
+                    <div class="comparison-grid">
+                        <div class="comparison-item proportional">
+                            <h4>Proportional Relationships</h4>
+                            <ul>
+                                <li><strong>Always</strong> passes through the origin (0, 0)</li>
+                                <li>Equation form: <strong>y = kx</strong></li>
+                                <li>The ratio y/x is <strong>constant</strong> for all points</li>
+                                <li>No y-intercept (or y-intercept = 0)</li>
+                                <li>Example: Distance = Rate x Time (starting from 0)</li>
+                            </ul>
+                        </div>
+                        <div class="comparison-item linear">
+                            <h4>Linear Relationships</h4>
+                            <ul>
+                                <li>May or may not pass through the origin</li>
+                                <li>Equation form: <strong>y = mx + b</strong></li>
+                                <li>Has a <strong>constant rate of change</strong> (slope)</li>
+                                <li>Can have any y-intercept</li>
+                                <li>Example: Cost = $5/item + $10 shipping</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>The Big Idea</h3>
+                    <div class="formula-highlight">
+                        All proportional relationships ARE linear, but NOT all linear relationships are proportional!
+                    </div>
+                    <p>A proportional relationship is a <em>special type</em> of linear relationship where b = 0 (the line passes through the origin).</p>
+                </div>
+
+                <div class="definition-section">
+                    <h3>How to Identify Proportional Relationships</h3>
+                    <div class="definition-grid">
+                        <div class="definition-item">
+                            <h4>From a Table</h4>
+                            <ol>
+                                <li>Calculate y/x for each row</li>
+                                <li>If all ratios are <strong>equal</strong>, it's proportional</li>
+                                <li>The constant ratio is <strong>k</strong></li>
+                                <li>Check: when x = 0, y must = 0</li>
+                            </ol>
+                        </div>
+                        <div class="definition-item">
+                            <h4>From a Graph</h4>
+                            <ol>
+                                <li>Must be a <strong>straight line</strong></li>
+                                <li>Must pass through <strong>(0, 0)</strong></li>
+                                <li>If both conditions are met, it's proportional</li>
+                                <li>The slope equals k</li>
+                            </ol>
+                        </div>
+                        <div class="definition-item">
+                            <h4>From an Equation</h4>
+                            <ol>
+                                <li>Must be in form <strong>y = kx</strong></li>
+                                <li>No added or subtracted constant</li>
+                                <li>k can be any number (positive or negative)</li>
+                                <li>Examples: y = 3x, y = 0.5x, y = -2x</li>
+                            </ol>
+                        </div>
+                        <div class="definition-item">
+                            <h4>From a Word Problem</h4>
+                            <ol>
+                                <li>Look for "per" (rate) language</li>
+                                <li>Check if starting value is 0</li>
+                                <li>No initial fee or starting amount</li>
+                                <li>"$5 per hour" with no base fee = proportional</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="example-box">
+                    <h4>Example 1: Is This Table Proportional?</h4>
+                    <table class="data-table">
+                        <tr><th>x</th><th>y</th><th>y/x</th></tr>
+                        <tr><td>2</td><td>6</td><td>6/2 = 3</td></tr>
+                        <tr><td>4</td><td>12</td><td>12/4 = 3</td></tr>
+                        <tr><td>5</td><td>15</td><td>15/5 = 3</td></tr>
+                        <tr><td>8</td><td>24</td><td>24/8 = 3</td></tr>
+                    </table>
+                    <p><strong>Yes!</strong> All ratios equal 3, so this is proportional with k = 3.</p>
+                    <p>Equation: <strong>y = 3x</strong></p>
+                </div>
+
+                <div class="example-box">
+                    <h4>Example 2: Is This Table Proportional?</h4>
+                    <table class="data-table">
+                        <tr><th>x</th><th>y</th><th>y/x</th></tr>
+                        <tr><td>1</td><td>5</td><td>5/1 = 5</td></tr>
+                        <tr><td>2</td><td>8</td><td>8/2 = 4</td></tr>
+                        <tr><td>3</td><td>11</td><td>11/3 = 3.67</td></tr>
+                        <tr><td>4</td><td>14</td><td>14/4 = 3.5</td></tr>
+                    </table>
+                    <p><strong>No!</strong> The ratios are NOT equal, so this is NOT proportional.</p>
+                    <p>However, it IS linear: y = 3x + 2 (rate of change is 3, starts at 2)</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>Example 3: Real-World Comparison</h4>
+                    <p><strong>Proportional:</strong> A car travels at 60 mph. Distance = 60 x time</p>
+                    <p>At 0 hours, distance = 0 miles. Passes through origin!</p>
+                    <br>
+                    <p><strong>Linear (not proportional):</strong> A taxi charges $3 base fee + $2 per mile.</p>
+                    <p>Cost = 2x + 3. At 0 miles, cost = $3 (not zero). Does NOT pass through origin!</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>Example 4: Graph Analysis</h4>
+                    <p><strong>Question:</strong> A graph shows a straight line passing through (0, 0) and (4, 12).</p>
+                    <p><strong>Is it proportional?</strong></p>
+                    <p><strong>Answer:</strong> Yes! It's a straight line AND passes through the origin.</p>
+                    <p>The constant of proportionality k = 12/4 = 3, so y = 3x</p>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="btn btn-secondary" onclick="printWorksheet()">Print Worksheet</button>
+                <button class="btn btn-primary" onclick="nextPhase()">Continue to Videos</button>
+            </div>
+        </div>
+
+        <!-- Phase 2: Video -->
+        <div class="content-card" id="phase2">
+            <div class="phase-header">
+                <span class="phase-number">Phase 2</span>
+                <h2>Video Lessons</h2>
+            </div>
+
+            <h3 class="video-title">Video 1: Introduction to Proportional Relationships</h3>
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/plFOq4JaEyI"
+                    title="Introduction to Proportional Relationships"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="video-notes">
+                <h3>Key Points - Proportional Relationships</h3>
+                <ul>
+                    <li>Proportional relationships have the form <strong>y = kx</strong></li>
+                    <li>The constant k is called the <strong>constant of proportionality</strong></li>
+                    <li>All proportional relationships pass through <strong>(0, 0)</strong></li>
+                    <li>The ratio y/x is the same for every point</li>
+                    <li>k represents the unit rate</li>
+                </ul>
+            </div>
+
+            <h3 class="video-title">Video 2: Identifying Proportional Relationships</h3>
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/rQUSuw0hq7U"
+                    title="Identifying Proportional Relationships"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="video-notes">
+                <h3>Key Points - Identifying Proportional Relationships</h3>
+                <ul>
+                    <li>Check if all y/x ratios are <strong>equal</strong></li>
+                    <li>Graph must be a <strong>straight line through the origin</strong></li>
+                    <li>Tables: calculate y divided by x for each row</li>
+                    <li>Equations: look for form y = kx (no added constant)</li>
+                    <li>Word problems: no starting value or initial fee</li>
+                </ul>
+            </div>
+
+            <h3 class="video-title">Video 3: Linear vs. Proportional Relationships</h3>
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/6ImX0zxPPWY"
+                    title="Linear vs Proportional Relationships"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="video-notes">
+                <h3>Key Points - Linear vs. Proportional</h3>
+                <ul>
+                    <li>All proportional relationships are linear</li>
+                    <li>NOT all linear relationships are proportional</li>
+                    <li>Linear: y = mx + b (can have any y-intercept)</li>
+                    <li>Proportional: y = kx (y-intercept must be 0)</li>
+                    <li>The key test: Does it pass through the origin?</li>
+                </ul>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="btn btn-secondary" onclick="prevPhase()">Back</button>
+                <button class="btn btn-primary" onclick="nextPhase()">Continue to Practice</button>
+            </div>
+        </div>
+
+        <!-- Phase 3: Guided Practice -->
+        <div class="content-card" id="phase3">
+            <div class="phase-header">
+                <span class="phase-number">Phase 3</span>
+                <h2>Guided Practice</h2>
+            </div>
+
+            <!-- Exercise 1 -->
+            <div class="exercise-container" id="exercise1">
+                <h3>Exercise 1: Identifying from a Table</h3>
+                <div class="problem-statement">
+                    <p>Determine if this relationship is proportional:</p>
+                    <table class="data-table">
+                        <tr><th>x</th><th>y</th></tr>
+                        <tr><td>2</td><td>10</td></tr>
+                        <tr><td>4</td><td>20</td></tr>
+                        <tr><td>6</td><td>30</td></tr>
+                    </table>
+                </div>
+
+                <div class="step-container visible active" id="ex1-step1">
+                    <p class="step-question"><strong>Step 1:</strong> Calculate y/x for the first row. What is 10/2?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep1Ex1('correct')">5</button>
+                        <button class="choice-btn" onclick="checkStep1Ex1('wrong1')">8</button>
+                        <button class="choice-btn" onclick="checkStep1Ex1('wrong2')">12</button>
+                    </div>
+                    <div class="result-badge" id="ex1-result1"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex1-step2">
+                    <p class="step-question"><strong>Step 2:</strong> Calculate y/x for the second row. What is 20/4?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep2Ex1('correct')">5</button>
+                        <button class="choice-btn" onclick="checkStep2Ex1('wrong1')">16</button>
+                        <button class="choice-btn" onclick="checkStep2Ex1('wrong2')">24</button>
+                    </div>
+                    <div class="result-badge" id="ex1-result2"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex1-step3">
+                    <p class="step-question"><strong>Step 3:</strong> Calculate y/x for the third row. What is 30/6?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep3Ex1('correct')">5</button>
+                        <button class="choice-btn" onclick="checkStep3Ex1('wrong1')">24</button>
+                        <button class="choice-btn" onclick="checkStep3Ex1('wrong2')">36</button>
+                    </div>
+                    <div class="result-badge" id="ex1-result3"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex1-step4">
+                    <p class="step-question"><strong>Step 4:</strong> All ratios equal 5. Is this relationship proportional?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep4Ex1('correct')">Yes, it's proportional</button>
+                        <button class="choice-btn" onclick="checkStep4Ex1('wrong1')">No, it's not proportional</button>
+                    </div>
+                    <div class="result-badge" id="ex1-result4"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex1-step5">
+                    <div class="result-badge correct">
+                        Exercise Complete! This is proportional with k = 5. The equation is y = 5x.
+                    </div>
+                    <button class="btn btn-primary" onclick="completeExercise(1)">Next Exercise</button>
+                </div>
+            </div>
+
+            <!-- Exercise 2 -->
+            <div class="exercise-container" id="exercise2" style="display: none;">
+                <h3>Exercise 2: Non-Proportional Table</h3>
+                <div class="problem-statement">
+                    <p>Determine if this relationship is proportional:</p>
+                    <table class="data-table">
+                        <tr><th>x</th><th>y</th></tr>
+                        <tr><td>1</td><td>4</td></tr>
+                        <tr><td>2</td><td>6</td></tr>
+                        <tr><td>3</td><td>8</td></tr>
+                    </table>
+                </div>
+
+                <div class="step-container visible active" id="ex2-step1">
+                    <p class="step-question"><strong>Step 1:</strong> Calculate y/x for the first row. What is 4/1?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep1Ex2('correct')">4</button>
+                        <button class="choice-btn" onclick="checkStep1Ex2('wrong1')">3</button>
+                        <button class="choice-btn" onclick="checkStep1Ex2('wrong2')">5</button>
+                    </div>
+                    <div class="result-badge" id="ex2-result1"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex2-step2">
+                    <p class="step-question"><strong>Step 2:</strong> Calculate y/x for the second row. What is 6/2?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep2Ex2('correct')">3</button>
+                        <button class="choice-btn" onclick="checkStep2Ex2('wrong1')">4</button>
+                        <button class="choice-btn" onclick="checkStep2Ex2('wrong2')">8</button>
+                    </div>
+                    <div class="result-badge" id="ex2-result2"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex2-step3">
+                    <p class="step-question"><strong>Step 3:</strong> The ratios are 4 and 3. Are they equal?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep3Ex2('correct')">No, they are different</button>
+                        <button class="choice-btn" onclick="checkStep3Ex2('wrong1')">Yes, they are equal</button>
+                    </div>
+                    <div class="result-badge" id="ex2-result3"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex2-step4">
+                    <p class="step-question"><strong>Step 4:</strong> Since ratios are NOT equal, is this proportional?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep4Ex2('correct')">No, not proportional</button>
+                        <button class="choice-btn" onclick="checkStep4Ex2('wrong1')">Yes, proportional</button>
+                    </div>
+                    <div class="result-badge" id="ex2-result4"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex2-step5">
+                    <div class="result-badge correct">
+                        Exercise Complete! This is NOT proportional (ratios differ). It IS linear: y = 2x + 2.
+                    </div>
+                    <button class="btn btn-primary" onclick="completeExercise(2)">Next Exercise</button>
+                </div>
+            </div>
+
+            <!-- Exercise 3 -->
+            <div class="exercise-container" id="exercise3" style="display: none;">
+                <h3>Exercise 3: Identifying from an Equation</h3>
+                <div class="problem-statement">
+                    <p>Which of these equations represents a proportional relationship?</p>
+                    <p>A) y = 4x + 3</p>
+                    <p>B) y = 7x</p>
+                    <p>C) y = x - 5</p>
+                </div>
+
+                <div class="step-container visible active" id="ex3-step1">
+                    <p class="step-question"><strong>Step 1:</strong> For y = 4x + 3, when x = 0, what is y?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep1Ex3('correct')">3</button>
+                        <button class="choice-btn" onclick="checkStep1Ex3('wrong1')">0</button>
+                        <button class="choice-btn" onclick="checkStep1Ex3('wrong2')">4</button>
+                    </div>
+                    <div class="result-badge" id="ex3-result1"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex3-step2">
+                    <p class="step-question"><strong>Step 2:</strong> For y = 7x, when x = 0, what is y?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep2Ex3('correct')">0</button>
+                        <button class="choice-btn" onclick="checkStep2Ex3('wrong1')">7</button>
+                        <button class="choice-btn" onclick="checkStep2Ex3('wrong2')">1</button>
+                    </div>
+                    <div class="result-badge" id="ex3-result2"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex3-step3">
+                    <p class="step-question"><strong>Step 3:</strong> For y = x - 5, when x = 0, what is y?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep3Ex3('correct')">-5</button>
+                        <button class="choice-btn" onclick="checkStep3Ex3('wrong1')">0</button>
+                        <button class="choice-btn" onclick="checkStep3Ex3('wrong2')">5</button>
+                    </div>
+                    <div class="result-badge" id="ex3-result3"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex3-step4">
+                    <p class="step-question"><strong>Step 4:</strong> Which equation passes through (0, 0) and is proportional?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep4Ex3('correct')">y = 7x</button>
+                        <button class="choice-btn" onclick="checkStep4Ex3('wrong1')">y = 4x + 3</button>
+                        <button class="choice-btn" onclick="checkStep4Ex3('wrong2')">y = x - 5</button>
+                    </div>
+                    <div class="result-badge" id="ex3-result4"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex3-step5">
+                    <div class="result-badge correct">
+                        Exercise Complete! y = 7x is proportional (form y = kx, passes through origin).
+                    </div>
+                    <button class="btn btn-primary" onclick="completeExercise(3)">Next Exercise</button>
+                </div>
+            </div>
+
+            <!-- Exercise 4 -->
+            <div class="exercise-container" id="exercise4" style="display: none;">
+                <h3>Exercise 4: Real-World Application</h3>
+                <div class="problem-statement">
+                    <p>A store sells apples at $2 per pound with no additional fees.</p>
+                    <p>Determine if this is a proportional relationship.</p>
+                </div>
+
+                <div class="step-container visible active" id="ex4-step1">
+                    <p class="step-question"><strong>Step 1:</strong> If you buy 0 pounds, how much do you pay?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep1Ex4('correct')">$0</button>
+                        <button class="choice-btn" onclick="checkStep1Ex4('wrong1')">$2</button>
+                        <button class="choice-btn" onclick="checkStep1Ex4('wrong2')">$1</button>
+                    </div>
+                    <div class="result-badge" id="ex4-result1"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex4-step2">
+                    <p class="step-question"><strong>Step 2:</strong> If you buy 3 pounds, how much do you pay?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep2Ex4('correct')">$6</button>
+                        <button class="choice-btn" onclick="checkStep2Ex4('wrong1')">$5</button>
+                        <button class="choice-btn" onclick="checkStep2Ex4('wrong2')">$3</button>
+                    </div>
+                    <div class="result-badge" id="ex4-result2"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex4-step3">
+                    <p class="step-question"><strong>Step 3:</strong> What equation represents this relationship? (Let x = pounds, y = cost)</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep3Ex4('correct')">y = 2x</button>
+                        <button class="choice-btn" onclick="checkStep3Ex4('wrong1')">y = 2x + 2</button>
+                        <button class="choice-btn" onclick="checkStep3Ex4('wrong2')">y = x + 2</button>
+                    </div>
+                    <div class="result-badge" id="ex4-result3"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex4-step4">
+                    <p class="step-question"><strong>Step 4:</strong> Is this relationship proportional?</p>
+                    <div class="choices">
+                        <button class="choice-btn" onclick="checkStep4Ex4('correct')">Yes, proportional</button>
+                        <button class="choice-btn" onclick="checkStep4Ex4('wrong1')">No, not proportional</button>
+                    </div>
+                    <div class="result-badge" id="ex4-result4"></div>
+                </div>
+
+                <div class="step-container hidden" id="ex4-step5">
+                    <div class="result-badge correct">
+                        Exercise Complete! y = 2x is proportional (passes through origin, constant rate $2/lb).
+                    </div>
+                    <button class="btn btn-primary" onclick="completeExercise(4)">Continue to Independent Practice</button>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="btn btn-secondary" onclick="prevPhase()">Back</button>
+                <button class="btn btn-primary" onclick="nextPhase()" id="phase3Next" disabled>Continue to Independent Practice</button>
+            </div>
+        </div>
+
+        <!-- Phase 4: Independent Practice -->
+        <div class="content-card" id="phase4">
+            <div class="phase-header">
+                <span class="phase-number">Phase 4</span>
+                <h2>Independent Practice</h2>
+            </div>
+
+            <div class="score-display">
+                <h3>Current Score</h3>
+                <div class="score-number"><span id="independentScore">0</span>/20</div>
+            </div>
+
+            <!-- Question 1 -->
+            <div class="independent-problem">
+                <h4>Question 1</h4>
+                <p class="problem-text">Which equation represents a proportional relationship?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(1, 'correct')">y = 5x</button>
+                    <button class="choice-btn" onclick="checkIndependent(1, 'wrong1')">y = 5x + 2</button>
+                    <button class="choice-btn" onclick="checkIndependent(1, 'wrong2')">y = x - 3</button>
+                </div>
+                <span class="result-inline" id="ind1-result"></span>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="independent-problem">
+                <h4>Question 2</h4>
+                <p class="problem-text">A proportional relationship MUST pass through which point?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(2, 'correct')">(0, 0)</button>
+                    <button class="choice-btn" onclick="checkIndependent(2, 'wrong1')">(1, 1)</button>
+                    <button class="choice-btn" onclick="checkIndependent(2, 'wrong2')">(0, 1)</button>
+                </div>
+                <span class="result-inline" id="ind2-result"></span>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="independent-problem">
+                <h4>Question 3</h4>
+                <p class="problem-text">In y = kx, what does k represent?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(3, 'correct')">Constant of proportionality</button>
+                    <button class="choice-btn" onclick="checkIndependent(3, 'wrong1')">Y-intercept</button>
+                    <button class="choice-btn" onclick="checkIndependent(3, 'wrong2')">X-intercept</button>
+                </div>
+                <span class="result-inline" id="ind3-result"></span>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="independent-problem">
+                <h4>Question 4</h4>
+                <p class="problem-text">Table: (2, 8), (3, 12), (5, 20). Calculate 8/2.</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(4, 'correct')">4</button>
+                    <button class="choice-btn" onclick="checkIndependent(4, 'wrong1')">6</button>
+                    <button class="choice-btn" onclick="checkIndependent(4, 'wrong2')">10</button>
+                </div>
+                <span class="result-inline" id="ind4-result"></span>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="independent-problem">
+                <h4>Question 5</h4>
+                <p class="problem-text">Using the same table (2,8), (3,12), (5,20), is the relationship proportional?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(5, 'correct')">Yes (all ratios = 4)</button>
+                    <button class="choice-btn" onclick="checkIndependent(5, 'wrong1')">No (ratios differ)</button>
+                    <button class="choice-btn" onclick="checkIndependent(5, 'wrong2')">Cannot determine</button>
+                </div>
+                <span class="result-inline" id="ind5-result"></span>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="independent-problem">
+                <h4>Question 6</h4>
+                <p class="problem-text">Which statement is TRUE about proportional relationships?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(6, 'correct')">All proportional relationships are linear</button>
+                    <button class="choice-btn" onclick="checkIndependent(6, 'wrong1')">All linear relationships are proportional</button>
+                    <button class="choice-btn" onclick="checkIndependent(6, 'wrong2')">Proportional relationships are never linear</button>
+                </div>
+                <span class="result-inline" id="ind6-result"></span>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="independent-problem">
+                <h4>Question 7</h4>
+                <p class="problem-text">A gym charges $20/month + $50 sign-up fee. Is this proportional?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(7, 'correct')">No (has initial fee)</button>
+                    <button class="choice-btn" onclick="checkIndependent(7, 'wrong1')">Yes (has constant rate)</button>
+                    <button class="choice-btn" onclick="checkIndependent(7, 'wrong2')">Yes (it's linear)</button>
+                </div>
+                <span class="result-inline" id="ind7-result"></span>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="independent-problem">
+                <h4>Question 8</h4>
+                <p class="problem-text">What is the y-intercept of a proportional relationship?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(8, 'correct')">0</button>
+                    <button class="choice-btn" onclick="checkIndependent(8, 'wrong1')">1</button>
+                    <button class="choice-btn" onclick="checkIndependent(8, 'wrong2')">k</button>
+                </div>
+                <span class="result-inline" id="ind8-result"></span>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="independent-problem">
+                <h4>Question 9</h4>
+                <p class="problem-text">Table: (1, 5), (2, 7), (3, 9). Calculate 5/1 and 7/2. Are they equal?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(9, 'correct')">No (5 ≠ 3.5)</button>
+                    <button class="choice-btn" onclick="checkIndependent(9, 'wrong1')">Yes (both = 5)</button>
+                    <button class="choice-btn" onclick="checkIndependent(9, 'wrong2')">Yes (both = 3.5)</button>
+                </div>
+                <span class="result-inline" id="ind9-result"></span>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="independent-problem">
+                <h4>Question 10</h4>
+                <p class="problem-text">Is y = 3x + 0 proportional?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(10, 'correct')">Yes (same as y = 3x)</button>
+                    <button class="choice-btn" onclick="checkIndependent(10, 'wrong1')">No (has + 0)</button>
+                    <button class="choice-btn" onclick="checkIndependent(10, 'wrong2')">Cannot determine</button>
+                </div>
+                <span class="result-inline" id="ind10-result"></span>
+            </div>
+
+            <!-- Question 11 -->
+            <div class="independent-problem">
+                <h4>Question 11</h4>
+                <p class="problem-text">A car travels at 50 mph. After 2 hours, how far has it traveled?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(11, 'correct')">100 miles</button>
+                    <button class="choice-btn" onclick="checkIndependent(11, 'wrong1')">52 miles</button>
+                    <button class="choice-btn" onclick="checkIndependent(11, 'wrong2')">25 miles</button>
+                </div>
+                <span class="result-inline" id="ind11-result"></span>
+            </div>
+
+            <!-- Question 12 -->
+            <div class="independent-problem">
+                <h4>Question 12</h4>
+                <p class="problem-text">Is the relationship "distance = 50 x time" proportional?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(12, 'correct')">Yes (y = kx form)</button>
+                    <button class="choice-btn" onclick="checkIndependent(12, 'wrong1')">No (not linear)</button>
+                    <button class="choice-btn" onclick="checkIndependent(12, 'wrong2')">No (doesn't pass through origin)</button>
+                </div>
+                <span class="result-inline" id="ind12-result"></span>
+            </div>
+
+            <!-- Question 13 -->
+            <div class="independent-problem">
+                <h4>Question 13</h4>
+                <p class="problem-text">For the proportional relationship y = 8x, what is k?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(13, 'correct')">8</button>
+                    <button class="choice-btn" onclick="checkIndependent(13, 'wrong1')">x</button>
+                    <button class="choice-btn" onclick="checkIndependent(13, 'wrong2')">0</button>
+                </div>
+                <span class="result-inline" id="ind13-result"></span>
+            </div>
+
+            <!-- Question 14 -->
+            <div class="independent-problem">
+                <h4>Question 14</h4>
+                <p class="problem-text">A graph shows a straight line passing through (0, 3) and (2, 7). Is it proportional?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(14, 'correct')">No (doesn't pass through origin)</button>
+                    <button class="choice-btn" onclick="checkIndependent(14, 'wrong1')">Yes (it's a straight line)</button>
+                    <button class="choice-btn" onclick="checkIndependent(14, 'wrong2')">Yes (has constant slope)</button>
+                </div>
+                <span class="result-inline" id="ind14-result"></span>
+            </div>
+
+            <!-- Question 15 -->
+            <div class="independent-problem">
+                <h4>Question 15</h4>
+                <p class="problem-text">If y = 6x, what is y when x = 5?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(15, 'correct')">30</button>
+                    <button class="choice-btn" onclick="checkIndependent(15, 'wrong1')">11</button>
+                    <button class="choice-btn" onclick="checkIndependent(15, 'wrong2')">1.2</button>
+                </div>
+                <span class="result-inline" id="ind15-result"></span>
+            </div>
+
+            <!-- Question 16 -->
+            <div class="independent-problem">
+                <h4>Question 16</h4>
+                <p class="problem-text">Which is NOT a characteristic of a proportional relationship?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(16, 'correct')">Has a non-zero y-intercept</button>
+                    <button class="choice-btn" onclick="checkIndependent(16, 'wrong1')">Passes through the origin</button>
+                    <button class="choice-btn" onclick="checkIndependent(16, 'wrong2')">Has a constant ratio y/x</button>
+                </div>
+                <span class="result-inline" id="ind16-result"></span>
+            </div>
+
+            <!-- Question 17 -->
+            <div class="independent-problem">
+                <h4>Question 17</h4>
+                <p class="problem-text">Water costs $3 per gallon. Write the equation for total cost (y) based on gallons (x).</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(17, 'correct')">y = 3x</button>
+                    <button class="choice-btn" onclick="checkIndependent(17, 'wrong1')">y = x + 3</button>
+                    <button class="choice-btn" onclick="checkIndependent(17, 'wrong2')">y = 3x + 1</button>
+                </div>
+                <span class="result-inline" id="ind17-result"></span>
+            </div>
+
+            <!-- Question 18 -->
+            <div class="independent-problem">
+                <h4>Question 18</h4>
+                <p class="problem-text">Table: (0, 0), (2, 6), (4, 12). What is the constant of proportionality?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(18, 'correct')">3</button>
+                    <button class="choice-btn" onclick="checkIndependent(18, 'wrong1')">6</button>
+                    <button class="choice-btn" onclick="checkIndependent(18, 'wrong2')">2</button>
+                </div>
+                <span class="result-inline" id="ind18-result"></span>
+            </div>
+
+            <!-- Question 19 -->
+            <div class="independent-problem">
+                <h4>Question 19</h4>
+                <p class="problem-text">Is y = -4x a proportional relationship?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(19, 'correct')">Yes (k can be negative)</button>
+                    <button class="choice-btn" onclick="checkIndependent(19, 'wrong1')">No (k must be positive)</button>
+                    <button class="choice-btn" onclick="checkIndependent(19, 'wrong2')">No (not in correct form)</button>
+                </div>
+                <span class="result-inline" id="ind19-result"></span>
+            </div>
+
+            <!-- Question 20 -->
+            <div class="independent-problem">
+                <h4>Question 20</h4>
+                <p class="problem-text">A pizza shop charges $12 per pizza with free delivery. Is cost vs. pizzas proportional?</p>
+                <div class="choices">
+                    <button class="choice-btn" onclick="checkIndependent(20, 'correct')">Yes (y = 12x, no extra fees)</button>
+                    <button class="choice-btn" onclick="checkIndependent(20, 'wrong1')">No (pizza is expensive)</button>
+                    <button class="choice-btn" onclick="checkIndependent(20, 'wrong2')">No (free delivery changes it)</button>
+                </div>
+                <span class="result-inline" id="ind20-result"></span>
+            </div>
+
+            <div id="finalScore" class="score-display">
+                <h3>Final Score</h3>
+                <div class="score-number" id="finalScoreNumber">0/20</div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="btn btn-secondary" onclick="prevPhase()">Back</button>
+                <button class="btn btn-primary" onclick="nextPhase()" id="phase4Next" disabled>View Results</button>
+            </div>
+        </div>
+
+        <!-- Phase 5: Completion -->
+        <div class="content-card" id="phase5">
+            <div class="phase-header">
+                <span class="phase-number">Phase 5</span>
+                <h2>Lesson Complete!</h2>
+            </div>
+
+            <div class="completion-content">
+                <div class="completion-icon">&#127942;</div>
+                <div class="completion-message">
+                    <h3>Congratulations!</h3>
+                    <p>You have completed the Linear vs. Proportional Relationships - Part 1 lesson.</p>
+                </div>
+
+                <div class="results-summary">
+                    <h4>Your Results</h4>
+                    <div class="result-item">
+                        <span>Guided Practice Exercises</span>
+                        <span>4/4 Complete</span>
+                    </div>
+                    <div class="result-item">
+                        <span>Independent Practice</span>
+                        <span id="finalIndScore">0/20</span>
+                    </div>
+                    <div class="result-item">
+                        <span>Overall Score</span>
+                        <span id="overallScore">0/24</span>
+                    </div>
+                </div>
+
+                <div class="key-takeaways" style="background: #fffbeb; padding: 20px; border-radius: 12px; margin: 20px 0; text-align: left;">
+                    <h4 style="color: #d97706; margin-bottom: 15px;">Key Takeaways</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Proportional relationships have the form <strong>y = kx</strong></li>
+                        <li>Proportional relationships ALWAYS pass through <strong>(0, 0)</strong></li>
+                        <li>The constant of proportionality <strong>k = y/x</strong> for all points</li>
+                        <li>Linear relationships have the form <strong>y = mx + b</strong></li>
+                        <li>ALL proportional relationships are linear, but NOT vice versa</li>
+                        <li>To test: check if y/x ratios are equal AND passes through origin</li>
+                        <li>Real-world: no initial fee/starting value = proportional</li>
+                    </ul>
+                </div>
+
+                <div id="printResults" style="display: none;">
+                    <h4>Independent Practice Results</h4>
+                    <div id="printIndependentResults"></div>
+                    <p><strong>Score: <span id="printFinalScore">0</span>/20 (<span id="printPercentage">0</span>%)</strong></p>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="btn btn-secondary" onclick="printResults()">Print Results</button>
+                <button class="btn btn-primary" onclick="restartLesson()">Restart Lesson</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
